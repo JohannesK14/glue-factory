@@ -8,6 +8,19 @@ To ensure reproducibility, this fork uses [uv](https://docs.astral.sh/uv/) to ma
 
 **Prerequisite:** Install uv.
 
+Run:
+```bash
+git clone --recurse-submodules https://github.com/JohannesK14/glue-factory.git
+```
+
+or
+
+```bash
+git submodule update --init --recursive
+```
+
+to fetch [RIPE](https://github.com/fraunhoferhhi/RIPE) and [RIPE++](https://github.com/fraunhoferhhi/RIPEpp) as submodules.
+
 ### MegaDepth1500 + HPatches
 
 **RIPE**
