@@ -41,7 +41,7 @@ dependencies = [
     "peft>=0.13.2",
     "dotenv>=0.9.9",
     "wandb>=0.24.2",
-    "ripepp @ git+https://github.com/fraunhoferhhi/RIPEpp.git",
+    "ripepp @ git+https://github.com/fraunhoferhhi/RIPEpp.git@0666e62bf00569870bbcc1fe4b2e03976fc563f8",
 ]
 urls = {Repository = "https://github.com/cvg/glue-factory"}
 
