@@ -12,7 +12,7 @@ import torch
 DEFAULT_CKPT = "ripe++lightglue.tar"
 
 # Dummy placeholder URL - replace with the real host once available.
-CKPT_URL_BASE = "https://datacloud.hhi.fraunhofer.de/public.php/dav/files/P6GTAKgejiaK9BC/"
+CKPT_URL_BASE = "https://datacloud.hhi.fraunhofer.de/public.php/dav/files/4QdF5Wpe9FzXd8Q/"
 
 CKPT_VARIANTS = {
     "default": DEFAULT_CKPT,  # ripe++lightglue.tar
