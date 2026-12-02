@@ -1,3 +1,4 @@
 [submodule "thirdparty/ripe"]
 	path = thirdparty/ripe
 	url = https://github.com/fraunhoferhhi/RIPE.git
+# ripepp gets added via pip
